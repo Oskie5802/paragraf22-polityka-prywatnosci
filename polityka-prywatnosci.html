@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paragraf 22 – Polityka prywatności / Privacy Policy</title>
+<meta name="description" content="Polityka prywatności aplikacji mobilnej Paragraf 22 (Android, iOS).">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1d1d1f; --muted: #5f6368; --line: #e3e3e6;
+    --accent: #0b6e4f; --box: #f4f7f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121314; --fg: #ececee; --muted: #a3a6ab; --line: #2c2e31;
+            --accent: #5fd0a6; --box: #1b1e1d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 780px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 2em 0 .5em; padding-top: .5em; border-top: 1px solid var(--line); }
+  h3 { font-size: 1rem; margin: 1.4em 0 .3em; }
+  p, li { margin: .4em 0; }
+  ul { padding-left: 1.3em; }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); margin: 0 0 1.5em; }
+  .lang { display: flex; gap: 12px; margin: 0 0 1.5em; }
+  .lang a { padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; }
+  .box { background: var(--box); border-radius: 10px; padding: 12px 16px; margin: 1em 0; }
+  table { width: 100%; border-collapse: collapse; margin: 1em 0; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
+  th { font-weight: 600; }
+  .scroll { overflow-x: auto; }
+  hr { border: 0; border-top: 3px double var(--line); margin: 4em 0 2em; }
+</style>
+</head>
+<body>
+<main>
+
+<nav class="lang"><a href="#pl">Polski</a><a href="#en">English</a></nav>
+
+<!-- ===================== POLSKI ===================== -->
+<article id="pl" lang="pl">
+<h1>Polityka prywatności aplikacji Paragraf 22</h1>
+<p class="meta">Obowiązuje od 2 grudnia 2026 r.</p>
+
+<p>Ta polityka wyjaśnia, jakie dane przetwarza aplikacja mobilna <strong>Paragraf 22</strong> (Android i iOS), w jakim celu, komu je przekazujemy i jakie masz prawa. Stosujemy rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO) oraz polskie przepisy o ochronie danych osobowych.</p>
+
+<div class="box">
+<strong>W skrócie</strong>
+<ul>
+  <li>Nie zakładasz konta i nie podajesz imienia, e-maila ani numeru telefonu.</li>
+  <li>Zapisane dokumenty (zdjęcia, PDF-y, kwoty, numery kont) są przechowywane <strong>tylko na Twoim telefonie</strong>.</li>
+  <li>Zdjęcie lub PDF wysyłamy do usługi AI wyłącznie po to, żeby odczytać z niego dane. Nie przechowujemy go na naszym serwerze.</li>
+  <li>Nie używamy reklam, narzędzi analitycznych ani śledzenia między aplikacjami.</li>
+</ul>
+</div>
+
+<h2>1. Administrator danych</h2>
+<p>Administratorem danych jest <strong>Tomasz Dziki</strong>, prowadzący działalność gospodarczą pod firmą <strong>Paragraf 22 systemu Tomasz Dziki</strong>, adres do doręczeń: ul. Wincentego Pstrowskiego 14b/74, 10-602 Olsztyn, NIP 7392944885, REGON 361366371.</p>
+<p>Kontakt we wszystkich sprawach dotyczących danych osobowych: <a href="mailto:hopsihopsi82@gmail.com">hopsihopsi82@gmail.com</a>.</p>
+
+<h2>2. Jakie dane przetwarzamy i po co</h2>
+
+<h3>2.1. Dokumenty zapisane w aplikacji (tylko na urządzeniu)</h3>
+<p>Zdjęcia i pliki PDF paragonów i faktur oraz odczytane z nich dane (kontrahent, kwota, waluta, daty, numer dokumentu, termin płatności, numer rachunku bankowego, NIP) zapisują się w lokalnej bazie na Twoim telefonie. Nie mamy do nich dostępu i nie wysyłamy ich do żadnej chmury. Usunięcie dokumentu w aplikacji albo odinstalowanie aplikacji usuwa te dane z telefonu. Kopie zapasowe telefonu (np. iCloud, Google) działają według ustawień Twojego urządzenia.</p>
+
+<h3>2.2. Odczyt dokumentu przez AI</h3>
+<p>Gdy skanujesz dokument, wybrane zdjęcie lub plik PDF jest przesyłane szyfrowanym połączeniem (HTTPS) do naszego serwera pośredniczącego (Cloudflare Workers), a stamtąd do usługi <strong>Google Gemini API</strong>, która zwraca odczytane pola. Razem z plikiem wysyłamy losowy identyfikator instalacji (pkt 2.3). Dokument może zawierać dane osobowe – Twoje albo innych osób (np. imię i nazwisko sprzedawcy, adres, numer rachunku).</p>
+<ul>
+  <li><strong>Cel:</strong> wykonanie usługi odczytu, o którą prosisz.</li>
+  <li><strong>Podstawa prawna:</strong> art. 6 ust. 1 lit. b RODO (wykonanie umowy o świadczenie usługi).</li>
+  <li><strong>Przechowywanie:</strong> nasz serwer nie zapisuje treści dokumentu – przekazuje go i zwraca wynik. Google może przechowywać dane zapytania przez ograniczony czas wyłącznie w celu wykrywania nadużyć i naruszeń zasad, zgodnie z warunkami Gemini API dla usług płatnych; nie używa ich do trenowania modeli.</li>
+</ul>
+<p>Odczyt AI może zawierać błędy. Przed zapisem możesz sprawdzić i poprawić każde pole albo wpisać dane ręcznie, bez wysyłania pliku.</p>
+
+<h3>2.3. Identyfikator instalacji i saldo skanów</h3>
+<p>Aplikacja tworzy anonimowy identyfikator instalacji (na iOS losowy, zapisany w pęku kluczy urządzenia; na Androidzie skrót identyfikatora ANDROID_ID przypisanego tej aplikacji). Nie zawiera on imienia, e-maila ani numeru telefonu. Służy do:</p>
+<ul>
+  <li>prowadzenia salda kupionych skanów i przypisania do niego zakupów,</li>
+  <li>ograniczania liczby zapytań i ochrony serwera przed nadużyciami,</li>
+  <li>niepobierania drugi raz skanu za ponowione zapytanie o ten sam dokument.</li>
+</ul>
+<p><strong>Podstawa prawna:</strong> art. 6 ust. 1 lit. b RODO (prowadzenie salda i realizacja zakupów) oraz art. 6 ust. 1 lit. f RODO (nasz prawnie uzasadniony interes: bezpieczeństwo i ochrona przed nadużyciami).</p>
+
+<h3>2.4. Adres IP i dane techniczne</h3>
+<p>Przy każdym połączeniu z serwerem dostawca infrastruktury (Cloudflare) widzi Twój adres IP. Używamy go tylko do chwilowego limitu liczby zapytań na minutę; nie zapisujemy go w żadnej bazie. Cloudflare może przetwarzać dane techniczne połączenia przez krótki czas w celach bezpieczeństwa. <strong>Podstawa prawna:</strong> art. 6 ust. 1 lit. f RODO.</p>
+
+<h3>2.5. Zakupy w aplikacji</h3>
+<p>Pakiety skanów kupujesz przez <strong>App Store (Apple)</strong> albo <strong>Google Play (Google)</strong>. Płatność obsługuje sklep – nie otrzymujemy danych Twojej karty, imienia ani adresu e-mail. Do weryfikacji zakupów i prowadzenia salda używamy usługi <strong>RevenueCat</strong>, która otrzymuje identyfikator instalacji, informacje o transakcji (produkt, cena, waluta, data, identyfikator transakcji sklepu, kraj sklepu) oraz podstawowe dane techniczne (np. wersja systemu i aplikacji, adres IP).</p>
+<ul>
+  <li><strong>Podstawa prawna:</strong> art. 6 ust. 1 lit. b RODO (realizacja zakupu), art. 6 ust. 1 lit. c RODO (obowiązki podatkowe i rachunkowe), art. 6 ust. 1 lit. f RODO (obsługa reklamacji i zapobieganie oszustwom).</li>
+  <li><strong>Przechowywanie:</strong> dane o zakupach i saldzie – przez czas korzystania z aplikacji, a potem przez okres wymagany przepisami podatkowymi lub do przedawnienia roszczeń.</li>
+</ul>
+
+<h3>2.6. Kalendarz i powiadomienia</h3>
+<p>Za Twoją zgodą (systemowe okno uprawnień) aplikacja dodaje do kalendarza w telefonie wydarzenie z terminem płatności i ustawia lokalne powiadomienia. Wydarzenie zawiera m.in. nazwę kontrahenta i kwotę. Nie odczytujemy innych wpisów z Twojego kalendarza. Jeśli kalendarz jest synchronizowany z kontem (np. Google, iCloud), wydarzenie trafi tam zgodnie z Twoimi ustawieniami. Usunięcie dokumentu albo oznaczenie go jako zapłaconego usuwa wydarzenie i powiadomienia.</p>
+
+<h3>2.7. Aparat, zdjęcia i pliki</h3>
+<p>Dostęp do aparatu, galerii i plików jest używany tylko po to, żebyś mógł zrobić zdjęcie lub wybrać dokument. Aplikacja nie przegląda Twojej galerii i nie wysyła niczego bez Twojej czynności.</p>
+
+<h3>2.8. Kontakt z nami</h3>
+<p>Jeśli do nas napiszesz, przetwarzamy Twój adres e-mail i treść wiadomości, żeby odpowiedzieć (art. 6 ust. 1 lit. f RODO), przez czas potrzebny do załatwienia sprawy, a potem do przedawnienia ewentualnych roszczeń.</p>
+
+<h2>3. Odbiorcy danych</h2>
+<div class="scroll">
+<table>
+  <tr><th>Odbiorca</th><th>Rola</th><th>Dane</th></tr>
+  <tr><td>Cloudflare, Inc.</td><td>hosting serwera pośredniczącego</td><td>adres IP, identyfikator instalacji, przesyłany plik (tylko w trakcie przekazania)</td></tr>
+  <tr><td>Google LLC / Google Ireland Ltd. (Gemini API)</td><td>odczyt treści dokumentu przez AI</td><td>zdjęcie lub PDF dokumentu</td></tr>
+  <tr><td>RevenueCat, Inc.</td><td>obsługa zakupów i salda skanów</td><td>identyfikator instalacji, dane transakcji, dane techniczne</td></tr>
+  <tr><td>Apple Inc. / Google LLC (sklepy)</td><td>sprzedaż i płatność – jako samodzielni administratorzy, według własnych polityk prywatności</td><td>dane konta sklepu i płatności</td></tr>
+</table>
+</div>
+<p>Dostawcy działają na podstawie umów powierzenia przetwarzania danych (lub warunków przetwarzania danych) zgodnych z art. 28 RODO. Nie sprzedajemy danych i nie udostępniamy ich w celach reklamowych.</p>
+
+<h2>4. Przekazywanie danych poza EOG</h2>
+<p>Cloudflare, Google i RevenueCat mogą przetwarzać dane w Stanach Zjednoczonych lub innych krajach poza Europejskim Obszarem Gospodarczym. Odbywa się to na podstawie decyzji Komisji Europejskiej stwierdzającej odpowiedni stopień ochrony (EU–US Data Privacy Framework) – w przypadku podmiotów nim objętych – albo standardowych klauzul umownych zatwierdzonych przez Komisję Europejską (art. 46 ust. 2 lit. c RODO). Kopię zabezpieczeń możesz otrzymać, pisząc na adres podany w pkt 1.</p>
+
+<h2>5. Twoje prawa</h2>
+<p>Masz prawo do:</p>
+<ul>
+  <li>dostępu do swoich danych i otrzymania ich kopii,</li>
+  <li>sprostowania danych,</li>
+  <li>usunięcia danych,</li>
+  <li>ograniczenia przetwarzania,</li>
+  <li>przenoszenia danych (gdy przetwarzamy je na podstawie umowy),</li>
+  <li>sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie,</li>
+  <li>wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa, <a href="https://uodo.gov.pl">uodo.gov.pl</a>).</li>
+</ul>
+<p>Ponieważ aplikacja nie ma kont, nie wiemy, kim jesteś. Żeby zrealizować żądanie dotyczące danych zakupowych, poprosimy o numer zamówienia z potwierdzenia zakupu od Apple lub Google. Dane zapisane na telefonie usuniesz sam – usuwając dokumenty albo aplikację. Na żądania odpowiadamy bez zbędnej zwłoki, najpóźniej w ciągu miesiąca.</p>
+
+<h2>6. Dobrowolność</h2>
+<p>Korzystanie z aplikacji jest dobrowolne. Bez wysłania pliku do AI nie odczytamy dokumentu, ale możesz wpisać dane ręcznie. Bez zgody na kalendarz lub powiadomienia aplikacja działa, tylko nie przypomni o terminie. Nie podejmujemy wobec Ciebie decyzji opartych wyłącznie na zautomatyzowanym przetwarzaniu, które wywoływałyby skutki prawne (art. 22 RODO) – AI tylko podpowiada treść pól.</p>
+
+<h2>7. Bezpieczeństwo</h2>
+<p>Połączenia z serwerem są szyfrowane (HTTPS). Klucze dostępu do usług AI i płatności są przechowywane wyłącznie po stronie serwera, nie w aplikacji. Dostęp do danych na telefonie chroni blokada Twojego urządzenia – zalecamy jej używanie.</p>
+
+<h2>8. Dzieci</h2>
+<p>Aplikacja nie jest przeznaczona dla dzieci poniżej 16 roku życia i nie zbieramy świadomie ich danych.</p>
+
+<h2>9. Zmiany polityki</h2>
+<p>Możemy aktualizować tę politykę, np. po zmianie funkcji aplikacji lub dostawców. Aktualna wersja jest zawsze dostępna pod tym adresem, z datą obowiązywania na górze strony. O istotnych zmianach poinformujemy w aplikacji lub w opisie aktualizacji w sklepie.</p>
+</article>
+
+<hr>
+
+<!-- ===================== ENGLISH ===================== -->
+<article id="en" lang="en">
+<h1>Paragraf 22 Privacy Policy</h1>
+<p class="meta">Effective 2 December 2026</p>
+
+<p>This policy explains what data the <strong>Paragraf 22</strong> mobile app (Android and iOS) processes, why, who we share it with and what your rights are. We apply the EU General Data Protection Regulation 2016/679 (GDPR) and Polish data protection law. In case of discrepancies, the Polish version prevails.</p>
+
+<div class="box">
+<strong>In short</strong>
+<ul>
+  <li>There is no account: you don't give us your name, email or phone number.</li>
+  <li>Saved documents (photos, PDFs, amounts, account numbers) are stored <strong>only on your phone</strong>.</li>
+  <li>A photo or PDF is sent to an AI service only to read it. Our server does not store it.</li>
+  <li>No ads, no analytics, no cross-app tracking.</li>
+</ul>
+</div>
+
+<h2>1. Data controller</h2>
+<p>The controller is <strong>Tomasz Dziki</strong>, sole trader operating as <strong>Paragraf 22 systemu Tomasz Dziki</strong>, address for service: ul. Wincentego Pstrowskiego 14b/74, 10-602 Olsztyn, Poland, tax ID (NIP) 7392944885, REGON 361366371.</p>
+<p>Contact for any data protection matter: <a href="mailto:hopsihopsi82@gmail.com">hopsihopsi82@gmail.com</a>.</p>
+
+<h2>2. What data we process and why</h2>
+
+<h3>2.1. Documents saved in the app (on your device only)</h3>
+<p>Photos and PDFs of receipts and invoices, and the data read from them (payee, amount, currency, dates, document number, due date, bank account number, tax ID), are saved in a local database on your phone. We have no access to them and they are not uploaded to any cloud. Deleting a document or uninstalling the app removes this data from your phone. Device backups (e.g. iCloud, Google) follow your device settings.</p>
+
+<h3>2.2. AI reading of documents</h3>
+<p>When you scan a document, the selected photo or PDF is sent over an encrypted connection (HTTPS) to our relay server (Cloudflare Workers) and from there to the <strong>Google Gemini API</strong>, which returns the extracted fields. A random installation ID (section 2.3) is sent with it. A document may contain personal data about you or other people (e.g. a seller's name, address or bank account).</p>
+<ul>
+  <li><strong>Purpose:</strong> providing the reading service you request.</li>
+  <li><strong>Legal basis:</strong> Art. 6(1)(b) GDPR (performance of a contract).</li>
+  <li><strong>Retention:</strong> our server does not store document content; it only relays it and returns the result. Google may keep request data for a limited period solely to detect abuse and policy violations, under the Gemini API terms for paid services, and does not use it to train models.</li>
+</ul>
+<p>AI results may contain errors. You can review and correct every field before saving, or type the data in by hand without sending the file.</p>
+
+<h3>2.3. Installation ID and scan balance</h3>
+<p>The app creates an anonymous installation ID (on iOS a random value kept in the device keychain; on Android a hash of the app-specific ANDROID_ID). It contains no name, email or phone number. It is used to:</p>
+<ul>
+  <li>keep the balance of purchased scans and link purchases to it,</li>
+  <li>rate-limit requests and protect the server from abuse,</li>
+  <li>avoid charging a scan twice when the same document is retried.</li>
+</ul>
+<p><strong>Legal basis:</strong> Art. 6(1)(b) GDPR (balance and purchases) and Art. 6(1)(f) GDPR (our legitimate interest in security and abuse prevention).</p>
+
+<h3>2.4. IP address and technical data</h3>
+<p>Our infrastructure provider (Cloudflare) sees your IP address on each connection. We use it only for a short-term per-minute request limit and do not store it in any database. Cloudflare may process connection data briefly for security purposes. <strong>Legal basis:</strong> Art. 6(1)(f) GDPR.</p>
+
+<h3>2.5. In-app purchases</h3>
+<p>Scan packs are bought through the <strong>App Store (Apple)</strong> or <strong>Google Play (Google)</strong>. The store handles payment; we never receive your card details, name or email. To verify purchases and keep your balance we use <strong>RevenueCat</strong>, which receives the installation ID, transaction details (product, price, currency, date, store transaction ID, store country) and basic technical data (e.g. OS and app version, IP address).</p>
+<ul>
+  <li><strong>Legal basis:</strong> Art. 6(1)(b) GDPR (fulfilling the purchase), Art. 6(1)(c) GDPR (tax and accounting obligations), Art. 6(1)(f) GDPR (handling complaints and preventing fraud).</li>
+  <li><strong>Retention:</strong> purchase and balance data are kept while you use the app, then for as long as tax law requires or until claims become time-barred.</li>
+</ul>
+
+<h3>2.6. Calendar and notifications</h3>
+<p>With your permission (system prompt), the app adds a payment due date event to your phone calendar and schedules local notifications. The event includes e.g. the payee name and amount. We do not read other calendar entries. If your calendar syncs with an account (e.g. Google, iCloud), the event is synced according to your settings. Deleting a document or marking it as paid removes the event and notifications.</p>
+
+<h3>2.7. Camera, photos and files</h3>
+<p>Access to the camera, photo library and files is used only so you can take a photo or pick a document. The app does not browse your library or send anything without your action.</p>
+
+<h3>2.8. Contacting us</h3>
+<p>If you email us, we process your email address and message to reply (Art. 6(1)(f) GDPR), for as long as needed to handle your request and then until any claims become time-barred.</p>
+
+<h2>3. Recipients</h2>
+<div class="scroll">
+<table>
+  <tr><th>Recipient</th><th>Role</th><th>Data</th></tr>
+  <tr><td>Cloudflare, Inc.</td><td>hosting of the relay server</td><td>IP address, installation ID, uploaded file (only while relayed)</td></tr>
+  <tr><td>Google LLC / Google Ireland Ltd. (Gemini API)</td><td>AI reading of document content</td><td>document photo or PDF</td></tr>
+  <tr><td>RevenueCat, Inc.</td><td>purchases and scan balance</td><td>installation ID, transaction data, technical data</td></tr>
+  <tr><td>Apple Inc. / Google LLC (app stores)</td><td>sale and payment – as independent controllers under their own privacy policies</td><td>store account and payment data</td></tr>
+</table>
+</div>
+<p>Providers act under data processing agreements (or data processing terms) meeting Art. 28 GDPR. We do not sell data or share it for advertising.</p>
+
+<h2>4. Transfers outside the EEA</h2>
+<p>Cloudflare, Google and RevenueCat may process data in the United States or other countries outside the European Economic Area. Such transfers rely on the European Commission's adequacy decision (EU–US Data Privacy Framework) for certified companies, or on Standard Contractual Clauses approved by the Commission (Art. 46(2)(c) GDPR). You can request a copy of the safeguards at the address in section 1.</p>
+
+<h2>5. Your rights</h2>
+<p>You have the right to:</p>
+<ul>
+  <li>access your data and get a copy,</li>
+  <li>rectification,</li>
+  <li>erasure,</li>
+  <li>restriction of processing,</li>
+  <li>data portability (where processing is based on a contract),</li>
+  <li>object to processing based on legitimate interest,</li>
+  <li>lodge a complaint with the Polish supervisory authority, Prezes Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa, <a href="https://uodo.gov.pl">uodo.gov.pl</a>), or the authority in your country of residence.</li>
+</ul>
+<p>Because the app has no accounts, we don't know who you are. To handle a request about purchase data, we will ask for the order number from your Apple or Google receipt. Data stored on your phone you can delete yourself by deleting documents or the app. We reply without undue delay and within one month at the latest.</p>
+
+<h2>6. Voluntary use</h2>
+<p>Using the app is voluntary. Without sending a file to the AI we cannot read the document, but you can enter the data by hand. Without calendar or notification permission the app works, it just won't remind you. We make no decisions based solely on automated processing that produce legal effects (Art. 22 GDPR) – the AI only suggests field values.</p>
+
+<h2>7. Security</h2>
+<p>Connections to the server are encrypted (HTTPS). Access keys for the AI and payment services are kept only on the server, never in the app. Data on your phone is protected by your device lock – we recommend using one.</p>
+
+<h2>8. Children</h2>
+<p>The app is not intended for children under 16 and we do not knowingly collect their data.</p>
+
+<h2>9. Changes</h2>
+<p>We may update this policy, e.g. when app features or providers change. The current version is always available at this address, with its effective date at the top. We will announce material changes in the app or in the store update notes.</p>
+</article>
+
+</main>
+</body>
+</html>
