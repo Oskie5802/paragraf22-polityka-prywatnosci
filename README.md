@@ -1,0 +1,1 @@
+# paragraf22-polityka-prywatnosci
